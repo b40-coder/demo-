@@ -1,3 +1,3 @@
 # demo-
-my first git repository
-Srujana Pokala
+my first git repository.
+Srujana Pokala.
